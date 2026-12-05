@@ -4,436 +4,425 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Madhumitha M — Computer Science & Technology undergraduate, software developer, and published patent co-inventor.">
     <title>Madhumitha M | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-        <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
     <!-- Navigation -->
-
     <header>
-
         <nav>
-
             <h2 class="logo">Madhumitha M</h2>
 
-            <ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
 
+            <ul id="nav-links">
                 <li><a href="#home">Home</a></li>
-
                 <li><a href="#about">About</a></li>
-
                 <li><a href="#skills">Skills</a></li>
-
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
-
+                <li><a href="#patents">Patents</a></li>
                 <li><a href="#education">Education</a></li>
-
                 <li><a href="#certificates">Certificates</a></li>
-
                 <li><a href="#contact">Contact</a></li>
-
             </ul>
-
         </nav>
-
     </header>
 
     <!-- Hero Section -->
-
     <section id="home" class="hero">
-
         <div class="hero-text">
-
             <h3>Hello, I'm</h3>
-
-            <h1>Madhumitha.M</h1>
-
+            <h1>Madhumitha M</h1>
             <h2><span class="typing"></span></h2>
-
             <p>
-                Passionate about programming, problem-solving and
-                continuous learning. I enjoy building projects,
-                exploring new technologies and preparing for a career
-                in the software industry.
+                Passionate about programming, problem-solving and continuous learning.
+                I build practical web applications, Java/C++ software, and AI-assisted projects
+                while preparing for a career in the software industry.
             </p>
 
             <div class="buttons">
-
                 <a href="#projects" class="btn">View Projects</a>
-
-                <a href="assets/Madhumitha_M_Resume-2.pdf" class="btn" download>
-    Download Resume
-</a>
-
+                <a href="assets/Madhumitha_M_Resume-2.pdf" class="btn btn2" download>Download Resume</a>
             </div>
 
+            <div class="social-icons">
+                <a href="https://github.com/MSMadhumitha" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/madhumitha-ms" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:madhumapril@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
         </div>
-<div class="social-icons">
 
-    <a href="https://github.com/MSMadhumitha" target="_blank">
-        <i class="fab fa-github"></i>
-    </a>
-
-    <a href="https://www.linkedin.com/in/madhumitha-m-1869b832a/" target="_blank">
-        <i class="fab fa-linkedin"></i>
-    </a>
-
-</div>
         <div class="hero-image">
-
-            <img src="images/profile.jpg" alt="Madhumitha">
-
+            <img src="images/profile.jpg" alt="Madhumitha M">
         </div>
-
     </section>
 
     <!-- About -->
-
     <section id="about">
-
         <h2 class="heading">About Me</h2>
-
-        <p>
-
-            I am a third-year Computer Science and Technology student
-            at SNS College of Engineering, Coimbatore.
-
-            Although I completed my schooling with a Biology background,
-            my interest in technology motivated me to pursue Computer Science.
-
-            I am currently learning C++, strengthening my programming
-            skills, and working on projects to improve my practical
-            knowledge.
-
-            My dream is to become a professional Software Engineer
-            in a top multinational company.
-
-        </p>
-
+        <div class="about-box">
+            <p>
+                I am a Computer Science and Technology undergraduate at
+                <strong>SNS College of Technology, Coimbatore</strong> (2024 – 2028, CGPA: 8.35).
+                Although I completed my schooling with a Biology background, my interest in
+                technology motivated me to pursue Computer Science.
+            </p>
+            <p>
+                Through technical internships in web development, Java programming, and AI &amp;
+                robotics, along with national hackathons and two published Indian patents,
+                I continue strengthening my software engineering skills toward becoming a
+                Software Engineer.
+            </p>
+        </div>
     </section>
 
-    <!-- Skills -->
-
+    <!-- Skills & Languages -->
     <section id="skills">
-
-        <h2 class="heading">Skills</h2>
+        <h2 class="heading">Skills &amp; Languages</h2>
 
         <div class="skills-container">
-
             <div class="card">C++</div>
-
+            <div class="card">Java</div>
             <div class="card">Python</div>
-
-            <div class="card">Git</div>
-
-            <div class="card">GitHub</div>
-
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Git &amp; GitHub</div>
             <div class="card">Problem Solving</div>
-
-            <div class="card">German</div>
-
         </div>
 
+        <div class="languages-bar">
+            <h3>Languages</h3>
+            <div class="language-pills">
+                <span>English</span>
+                <span>Tamil</span>
+                <span>Telugu</span>
+                <span>German</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <h2 class="heading">Experience</h2>
+
+        <div class="project-container">
+            <div class="project-card">
+                <span class="card-date">06/2026 – 07/2026</span>
+                <h3>Web Development Intern</h3>
+                <p class="card-subtitle">Codtech IT Solutions · Coimbatore</p>
+                <p>
+                    Developed a responsive portfolio website using HTML, CSS, and JavaScript,
+                    built a mobile-friendly interface, and managed the project with Git and GitHub.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <span class="card-date">12/2025 – 01/2026</span>
+                <h3>Advanced AI &amp; Robotics Intern</h3>
+                <p class="card-subtitle">DLP International · Coimbatore</p>
+                <p>
+                    Completed a 15-day internship focused on AI, automation, and robotics,
+                    applying structured problem-solving through practical tasks.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <span class="card-date">06/2025 – 07/2025</span>
+                <h3>Java Programming Intern</h3>
+                <p class="card-subtitle">Internpe · Coimbatore</p>
+                <p>
+                    Built Java applications including Tic Tac Toe, Quiz App, and Number Guessing
+                    Game while applying OOP concepts, testing, and debugging.
+                </p>
+            </div>
+        </div>
     </section>
 
     <!-- Projects -->
-
     <section id="projects">
-
         <h2 class="heading">Projects</h2>
 
-        <div class="project-container">
-
+        <div class="project-container two-col">
             <div class="project-card">
-
-                <h3>Tic Tac Toe Game</h3>
-
+                <span class="card-date">Featured · Patent Published</span>
+                <h3>Smart Road Damage Reporting &amp; Monitoring System</h3>
                 <p>
-                    Console-based Tic Tac Toe game developed
-                    using C++ programming.
+                    Full-stack web platform where citizens submit road-damage photos with GPS
+                    coordinates and Leaflet map pin-drop fallback. Gemini Vision AI classifies
+                    damage type, severity, and priority for an admin maintenance dashboard.
                 </p>
-
+                <div class="project-links">
+                    <a href="https://smart-road-frontend-three.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/MSMadhumitha/Smart_Road" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
             </div>
 
             <div class="project-card">
-
-                <h3>Number Guessing Game</h3>
-
+                <span class="card-date">Smart India Hackathon · Patent Published</span>
+                <h3>Smart Curriculum Activity &amp; Attendance App</h3>
                 <p>
-                    Interactive C++ game using random number
-                    generation and loops.
+                    Unified academic platform combining QR, GPS, and Wi-Fi attendance verification
+                    with assignment tracking, cloud storage, role-based dashboards, and student
+                    engagement analytics.
                 </p>
-
             </div>
 
             <div class="project-card">
-
-                <h3>Smart Curriculum Attendance Activity</h3>
-
+                <span class="card-date">Web Application</span>
+                <h3>MindCare AI — Mental Health Support Companion</h3>
                 <p>
-                    Built during Smart India Hackathon
-                    participation to improve academic activity
-                    management.
+                    Web application designed to provide accessible mental health resources and
+                    AI-assisted support conversations in a clean, user-friendly interface.
                 </p>
-
+                <div class="project-links">
+                    <a href="https://mindcare-ai-omega.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+                    </a>
+                </div>
             </div>
 
             <div class="project-card">
-
-                <h3>Mental Health Support Application</h3>
-
+                <span class="card-date">Web Application</span>
+                <h3>Modern To-Do Task Manager</h3>
                 <p>
-                    Designed an application concept to provide
-                    mental health resources and support.
+                    Responsive task manager built for organizing daily workflows with quick task
+                    creation, completion tracking, and mobile support.
                 </p>
-
+                <div class="project-links">
+                    <a href="https://msmadhumitha.github.io/modern-to-do-task-manager/" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+                    </a>
+                </div>
             </div>
-
         </div>
+    </section>
 
+    <!-- Patents -->
+    <section id="patents">
+        <h2 class="heading">Published Patents</h2>
+
+        <div class="project-container two-col">
+            <div class="project-card">
+                <span class="card-date">App No. 202641107706 A · Journal No. 37/2026</span>
+                <h3>Smart Road Damage Reporting and Monitoring System</h3>
+                <p class="card-subtitle">Filed: 08/09/2026 · Published: 11/09/2026</p>
+                <p>
+                    Co-inventor (SNS College of Technology). Covers browser geolocation reporting,
+                    AI-based damage severity classification, and centralized maintenance tracking.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <span class="card-date">App No. 202641048452 A · Journal No. 18/2026</span>
+                <h3>Smart Curriculum Activity &amp; Attendance App</h3>
+                <p class="card-subtitle">Filed: 16/04/2026 · Published: 01/05/2026</p>
+                <p>
+                    Co-inventor (SNS College of Technology). Integrates QR, GPS, and Wi-Fi
+                    attendance validation with activity tracking, cloud records, and analytics.
+                </p>
+            </div>
+        </div>
     </section>
 
     <!-- Education -->
-
     <section id="education">
-
         <h2 class="heading">Education</h2>
 
-        <div class="edu-card">
-
-            <h3>B.E Computer Science and Technology</h3>
-
-            <p>SNS College of Engineering</p>
-
-            <p>CGPA : 8.0</p>
-
-            <p>2024 - Present</p>
-
+        <div class="edu-timeline">
+            <div class="edu-card">
+                <div class="edu-header">
+                    <div>
+                        <h3>B.E Computer Science and Technology</h3>
+                        <p class="edu-school">SNS College of Technology, Coimbatore</p>
+                    </div>
+                    <div class="edu-meta">
+                        <span class="edu-pill">2024 – 2028</span>
+                        <span class="edu-pill edu-score">CGPA : 8.35</span>
+                    </div>
+                </div>
+            </div>
         </div>
-
-        <div class="edu-card">
-
-            <h3>Higher Secondary</h3>
-
-            <p>Government Girls Higher Secondary School</p>
-
-            <p>75%</p>
-
-        </div>
-
-        <div class="edu-card">
-
-            <h3>SSLC</h3>
-
-            <p>Government Girls Higher Secondary School</p>
-
-            <p>75%</p>
-
-        </div>
-
     </section>
 
     <!-- Certificates -->
-
     <section id="certificates">
+        <h2 class="heading">My Certifications</h2>
 
-    <h2 class="heading">My Certifications</h2>
+        <div class="certificate-container">
+            <div class="certificate-card">
+                <a href="images/certificates/azure-ai.jpg" target="_blank">
+                    <img src="images/certificates/azure-ai.jpg" alt="Azure AI">
+                </a>
+                <h3>Microsoft Certified Azure AI Fundamentals</h3>
+                <p>Microsoft</p>
+            </div>
 
-    <div class="certificate-container">
+            <div class="certificate-card">
+                <a href="images/certificates/oracle-ai.jpg" target="_blank">
+                    <img src="images/certificates/oracle-ai.jpg" alt="Oracle AI">
+                </a>
+                <h3>Oracle Cloud Infrastructure AI Foundations Associate</h3>
+                <p>Oracle</p>
+            </div>
 
-        <div class="certificate-card">
-    <a href="images/certificates/azure-ai.jpg" target="_blank">
-        <img src="images/certificates/azure-ai.jpg" alt="Azure AI">
-    </a>
-    <h3>Microsoft Certified Azure AI Fundamentals</h3>
-</div>
+            <div class="certificate-card">
+                <a href="images/certificates/great-learning-ai.jpg" target="_blank">
+                    <img src="images/certificates/great-learning-ai.jpg" alt="Great Learning">
+                </a>
+                <h3>Artificial Intelligence Fundamentals</h3>
+                <p>Great Learning</p>
+            </div>
 
-        <div class="certificate-card">
-    <a href="images/certificates/oracle-ai.jpg" target="_blank">
-        <img src="images/certificates/oracle-ai.jpg" alt="Oracle AI">
-    </a>
-    <h3>Oracle Cloud Infrastructure AI Foundations Associate</h3>
-</div>
+            <div class="certificate-card">
+                <a href="images/certificates/ibm-design-thinking.jpg" target="_blank">
+                    <img src="images/certificates/ibm-design-thinking.jpg" alt="IBM Enterprise Design Thinking">
+                </a>
+                <h3>Enterprise Design Thinking Practitioner</h3>
+                <p>IBM</p>
+            </div>
 
-        <div class="certificate-card">
+            <div class="certificate-card">
+                <a href="images/certificates/nasscom.jpg" target="_blank">
+                    <img src="images/certificates/nasscom.jpg" alt="NASSCOM Digital Application Fundamentals">
+                </a>
+                <h3>Digital Application Fundamentals</h3>
+                <p>NASSCOM</p>
+            </div>
 
-    <a href="images/certificates/great-learning-ai.jpg" target="_blank">
-        <img src="images/certificates/great-learning-ai.jpg" alt="Great Learning">
-    </a>
-
-    <h3>Artificial Intelligence Fundamentals</h3>
-    <p>Great Learning</p>
-
-</div>
-
-        <div class="certificate-card">
-
-    <a href="images/certificates/ibm-design-thinking.jpg" target="_blank">
-        <img src="images/certificates/ibm-design-thinking.jpg" alt="IBM Enterprise Design Thinking">
-    </a>
-
-    <h3>Enterprise Design Thinking Practitioner</h3>
-    <p>IBM</p>
-
-</div>
-        <div class="certificate-card">
-
-    <a href="images/certificates/nasscom.jpg" target="_blank">
-        <img src="images/certificates/nasscom.jpg" alt="NASSCOM Digital Application Fundamentals">
-    </a>
-
-    <h3>Digital Application Fundamentals</h3>
-    <p>NASSCOM</p>
-
-</div>
-        <div class="certificate-card">
-
-    <a href="images/certificates/infosys-generative-ai.jpg" target="_blank">
-        <img src="images/certificates/infosys-generative-ai.jpg" alt="Generative AI for All">
-    </a>
-
-    <h3>Generative AI for All</h3>
-    <p>Infosys Springboard</p>
-
-</div>
-
-        
-
-        
-    </div>
-
-</section>
-</html>
-<section id="achievements">
-
-    <h2 class="heading">Achievements & Activities</h2>
-
-    <div class="certificate-container">
-
-        <div class="certificate-card">
-            <h3>🏆 Smart India Hackathon (SIH)</h3>
-            <p>
-                Participated in the Smart India Hackathon and collaborated with a
-                team to develop the <b>Smart Curriculum Attendance Activity</b>,
-                gaining hands-on experience in problem-solving and teamwork.
-            </p>
+            <div class="certificate-card">
+                <a href="images/certificates/infosys-generative-ai.jpg" target="_blank">
+                    <img src="images/certificates/infosys-generative-ai.jpg" alt="Generative AI for All">
+                </a>
+                <h3>Generative AI for All</h3>
+                <p>Infosys Springboard</p>
+            </div>
         </div>
+    </section>
 
-        <div class="certificate-card">
-            <h3>🏆 Kurukshetra Hackathon</h3>
-            <p>
-                Participated in Kurukshetra Hackathon and worked on innovative
-                software solutions while enhancing collaboration and technical skills.
-            </p>
+    <!-- Achievements -->
+    <section id="achievements">
+        <h2 class="heading">Achievements &amp; Activities</h2>
+
+        <div class="certificate-container">
+            <div class="certificate-card achievement-box">
+                <h3>🏆 Smart India Hackathon (SIH)</h3>
+                <p>
+                    Participated in the Smart India Hackathon and collaborated with a
+                    team to develop the <b>Smart Curriculum Attendance Activity</b>,
+                    gaining hands-on experience in problem-solving and teamwork.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>🏆 Kurukshetra Hackathon</h3>
+                <p>
+                    Participated in Kurukshetra Hackathon and worked on innovative
+                    software solutions while enhancing collaboration and technical skills.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>🏆 Odoo × Adani University Hackathon</h3>
+                <p>
+                    Participated in the Odoo × Adani University Hackathon, contributing
+                    to idea generation and software development in a competitive
+                    environment.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>🏆 Multi Modal AI Hackathon</h3>
+                <p>
+                    Explored Artificial Intelligence concepts and collaborated with a
+                    team to develop innovative AI-based solutions.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>🏆 The Mind Flayer Hackathon</h3>
+                <p>
+                    Participated in The Mind Flayer Hackathon, improving creative
+                    thinking, teamwork, and software development skills.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>💻 Coding &amp; Debugging Competition</h3>
+                <p>
+                    Participated in Coding and Debugging competitions to strengthen
+                    programming and logical problem-solving abilities.
+                </p>
+            </div>
+
+            <div class="certificate-card achievement-box">
+                <h3>🎉 VynFest 2025</h3>
+                <p>
+                    Participated in VynFest, organized by KPR Institute of Engineering
+                    and Technology, engaging in technical and innovation-based events.
+                </p>
+            </div>
         </div>
-
-        <div class="certificate-card">
-            <h3>🏆 Odoo × Adani University Hackathon</h3>
-            <p>
-                Participated in the Odoo × Adani University Hackathon, contributing
-                to idea generation and software development in a competitive
-                environment.
-            </p>
-        </div>
-
-        <div class="certificate-card">
-            <h3>🏆 Multi Modal AI Hackathon</h3>
-            <p>
-                Explored Artificial Intelligence concepts and collaborated with a
-                team to develop innovative AI-based solutions.
-            </p>
-        </div>
-
-        <div class="certificate-card">
-            <h3>🏆 The Mind Flayer Hackathon</h3>
-            <p>
-                Participated in The Mind Flayer Hackathon, improving creative
-                thinking, teamwork, and software development skills.
-            </p>
-        </div>
-
-        <div class="certificate-card">
-            <h3>💻 Coding & Debugging Competition</h3>
-            <p>
-                Participated in Coding and Debugging competitions to strengthen
-                programming and logical problem-solving abilities.
-            </p>
-        </div>
-
-        <div class="certificate-card">
-            <h3>🎉 VynFest 2025</h3>
-            <p>
-                Participated in VynFest, organized by KPR Institute of Engineering
-                and Technology, engaging in technical and innovation-based events.
-            </p>
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
     <!-- Contact -->
-
     <section id="contact">
-    <h2 class="section-title">Contact Me</h2>
+        <h2 class="heading">Contact Me</h2>
 
-    <div class="contact-container">
+        <div class="contact-container">
+            <p><i class="fas fa-envelope"></i> madhumapril@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91 7010222714</p>
+            <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu</p>
 
-        <p><i class="fas fa-envelope"></i> madhumapril@gmail.com</p>
-
-        <p><i class="fas fa-phone"></i> +91 7010222714</p>
-
-        <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu</p>
-
-        <div class="contact-buttons">
-
-            <a href="https://www.linkedin.com/in/madhumitha-ms"
-               target="_blank"
-               class="btn">
-                <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
-
-            <a href="https://github.com/MSMadhumitha"
-               target="_blank"
-               class="btn btn-outline">
-                <i class="fab fa-github"></i> GitHub
-            </a>
-
+            <div class="contact-buttons">
+                <a href="https://www.linkedin.com/in/madhumitha-ms" target="_blank" rel="noopener noreferrer" class="btn">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://github.com/MSMadhumitha" target="_blank" rel="noopener noreferrer" class="btn btn2">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
         </div>
-
-    </div>
-</section>
+    </section>
 
     <!-- Footer -->
-
     <footer>
-
-        <p>
-
-            © 2026 Madhumitha M |
-            Designed with ❤️
-
-        </p>
-
+        <p>© 2026 Madhumitha M | Designed with ❤️</p>
     </footer>
+
     <div class="visitor-count">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=MSMadhumitha.portfolio" alt="Visitor Count">
-</div>
+        <img src="https://visitor-badge.laobi.icu/badge?page_id=MSMadhumitha.portfolio" alt="Visitor Count">
+    </div>
+
+    <div class="cursor-glow"></div>
 
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script src="script.js"></script>
-    <div class="cursor-glow"></div>
 </body>
 
+</html>
